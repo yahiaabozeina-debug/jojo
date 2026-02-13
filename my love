@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>إلى حب عمري ❤️</title>
+<style>
+body {
+  background: linear-gradient(#ff9a9e, #fad0c4);
+  font-family: Arial;
+  text-align: center;
+  color: #fff;
+  padding: 50px;
+}
+.card {
+  background: rgba(255,255,255,0.2);
+  padding: 30px;
+  border-radius: 20px;
+}
+h1 {
+  font-size: 40px;
+}
+p {
+  font-size: 22px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>❤️ سيلا ❤️</h1>
+  <p>
+    إنتِ أحلى صدفة حصلت في حياتي  
+    وكل يوم معاكي هو نعمة بجد 🤍
+  </p>
+  <p>— بحبك دايمًا 🌹</p>
+</div>
+
+</body>
+</html>
